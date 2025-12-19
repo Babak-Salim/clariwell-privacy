@@ -8,7 +8,7 @@ ClariWell helps users understand and optimize their well-being through comprehen
 
 ## 📄 Privacy Policy
 
-The privacy policy is available at: [https://babaksalim.github.io/clariwell-privacy/](https://babaksalim.github.io/clariwell-privacy/)
+The privacy policy is available at: [https://babak-salim.github.io/clariwell-privacy/](https://babak-salim.github.io/clariwell-privacy/)
 
 ## 🔒 What This Policy Covers
 
